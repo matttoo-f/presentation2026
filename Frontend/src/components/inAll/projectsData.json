@@ -1,0 +1,114 @@
+{
+  "projects": [
+    {
+      "id": "vicake",
+      "name": "ViCake & Tablas",
+      "type": "branding + digital",
+      "year": 2025,
+      "client": "Emprendimiento local",
+      "description": "Desarrollo de identidad visual y presencia digital para marca de repostería.",
+      "challenge": "Crear una marca desde cero que transmitiera cercanía, calidad artesanal y diferenciación en un mercado saturado.",
+      "solution": "Diseño de identidad visual completa, incluyendo logotipo, paleta cromática, tipografía y piezas gráficas para redes sociales.",
+      "result": "Marca coherente y reconocible, mejorando la percepción del negocio y su presencia en redes.",
+      "role": [
+        "Diseño de marca",
+        "Dirección creativa",
+        "Diseño digital"
+      ],
+      "technologies": [
+        "Illustrator",
+        "Photoshop",
+        "Figma"
+      ],
+      "tags": [
+        "Branding",
+        "Diseño gráfico",
+        "Social media"
+      ],
+      "images": [
+        "/projects/vicake/cover.jpg",
+        "/projects/vicake/01.jpg",
+        "/projects/vicake/02.jpg"
+      ],
+      "links": {
+        "instagram": "https://instagram.com/",
+        "live": null,
+        "repo": null
+      }
+    },
+    {
+      "id": "plastimar",
+      "name": "Plastimar",
+      "type": "web + marketing",
+      "year": 2024,
+      "client": "Plastimar",
+      "description": "Optimización de sitio web y estrategia digital para empresa industrial.",
+      "challenge": "Mejorar la presencia digital y optimizar la comunicación de productos en una web existente.",
+      "solution": "Rediseño visual, mejora de estructura web, optimización SEO y generación de contenido visual (fotografía de productos).",
+      "result": "Mayor claridad en la navegación, mejor posicionamiento y fortalecimiento de la imagen de marca.",
+      "role": [
+        "Diseño web",
+        "Desarrollo",
+        "SEO",
+        "Fotografía de producto"
+      ],
+      "technologies": [
+        "WordPress",
+        "Elementor",
+        "HTML",
+        "CSS"
+      ],
+      "tags": [
+        "Web",
+        "SEO",
+        "Marketing",
+        "E-commerce"
+      ],
+      "images": [
+        "/projects/plastimar/cover.jpg",
+        "/projects/plastimar/01.jpg",
+        "/projects/plastimar/02.jpg"
+      ],
+      "links": {
+        "live": "https://plastimar.cl",
+        "repo": null
+      }
+    },
+    {
+      "id": "huella",
+      "name": "Huella App",
+      "type": "app",
+      "year": 2026,
+      "client": "Proyecto personal",
+      "description": "Aplicación móvil enfocada en facilitar la conexión entre negocios de barrio y usuarios.",
+      "challenge": "Diseñar una solución simple para digitalizar la interacción entre clientes y comercios locales.",
+      "solution": "Diseño UX/UI y desarrollo de una app mobile-first centrada en usabilidad y acceso rápido a información relevante.",
+      "result": "Prototipo funcional que valida la idea y permite visualizar el potencial del producto.",
+      "role": [
+        "UX/UI",
+        "Desarrollo Frontend",
+        "Concepto de producto"
+      ],
+      "technologies": [
+        "React Native",
+        "JavaScript",
+        "Figma"
+      ],
+      "tags": [
+        "App",
+        "UX",
+        "Startup",
+        "Mobile"
+      ],
+      "images": [
+        "/projects/huella/cover.jpg",
+        "/projects/huella/01.jpg",
+        "/projects/huella/02.jpg"
+      ],
+      "links": {
+        "live": null,
+        "repo": "https://github.com/"
+      }
+    }
+  ]
+}
